@@ -1,0 +1,6 @@
+{
+  "name": "Peponi Hills Academy",
+  "description": "Peponi Hills Academy — A premier Kenyan primary school nurturing young minds and inspiring bright futures through Competency-Based Education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
